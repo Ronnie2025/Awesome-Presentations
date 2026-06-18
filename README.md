@@ -27,6 +27,7 @@ This list contains free tools and resources for creating, designing, working wit
 * [Pexels](https://www.pexels.com/). The best free stock photos and royalty-free images & videos from creators.
 * [Pixabay](https://pixabay.com/). Stunning free images & royalty-free stock media. 
 * [SlidesCarnival](https://www.slidescarnival.com/). Free PPT templates & Google Slides themes for your presentations.
+* [PPT Template Generator](https://ronnie2025.github.io/ppt-template-generator/). Free browser-only generator for PPT layout plans, AI presentation prompts, and delivery checks.
 * [Google Fonts](https://fonts.google.com/) makes it easy to bring personality and performance to your websites and products.
 * [Font Squirrel](https://www.fontsquirrel.com/). Free fonts have met their match.
 
